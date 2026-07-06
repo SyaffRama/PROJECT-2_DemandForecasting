@@ -1,6 +1,6 @@
 ---
 
-## 📈 Project 2: Predictive Demand Forecasting Engine
+## Project 2: Predictive Demand Forecasting Engine
 
 ### 1. Introduction
 This project was launched as a targeted predictive analytics intervention following the development of the primary Supply Chain Control Tower. It transitions the enterprise from a reactive operational posture into a proactive fulfillment model by introducing automated machine learning forecasting.
